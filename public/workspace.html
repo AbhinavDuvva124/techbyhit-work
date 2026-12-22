@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<title>TechbyHIT One — Workspace</title>
+<meta name="description" content="A practical internal workspace for TechbyHIT Private Limited.">
+<link rel="stylesheet" href="/style.css?v=ems-v2-20261222"><link rel="stylesheet" href="/ems-enterprise.css?v=ems-v2-20261222"><link rel="stylesheet" href="/ems-rbac.css?v=ems-v2-20261222"><link rel="icon" type="image/png" href="/techbyhit-logo.png">
+</head>
+<body>
+<div class="shell">
+<button id="menu-backdrop" class="menu-backdrop" type="button" aria-label="Close menu" hidden></button>
+<aside id="sidebar" class="sidebar">
+  <a class="brand" href="#dashboard"><span class="brandmark"><img src="/techbyhit-logo.png" width="46" height="46" alt="TechbyHIT logo" class="brand-logo"></span><div><strong>TechbyHIT<span class="brand-one"> One</span></strong><small>WORKSPACE</small></div></a>
+  <div class="workspace"><span class="workspace-avatar">TH</span><div><strong>TechbyHIT Pvt. Ltd.</strong><small>Internal workspace</small></div></div>
+  <nav id="nav"></nav>
+  <div class="side-bottom"><div class="side-note"><span class="status-dot"></span> Enterprise edition</div><button class="nav-link" data-page="settings"><span class="nav-icon" data-icon="settings"></span> Settings</button><div class="side-profile"><div class="avatar navy" data-user-initials>TH</div><div><strong id="profile-name">Loading account</strong><small id="profile-role">Private workspace</small></div></div></div>
+</aside>
+<div class="main">
+  <header class="topbar"><div class="top-start"><button class="icon-btn menu-toggle" id="menu" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"><span data-icon="menu"></span></button><span class="crumb">Workspace <span> / </span> <b id="crumb">Overview</b></span></div><div class="top-actions"><button class="search-trigger" id="search"><span data-icon="search"></span><span>Quick search</span><kbd>⌘ K</kbd></button><button class="icon-btn notification" id="notifications" aria-label="Notifications"><span data-icon="bell"></span><span class="notification-count" id="notification-count" hidden></span></button><div class="avatar navy" data-user-initials>TH</div></div></header>
+  <main id="content" class="content" tabindex="-1"><section role="status" aria-live="polite" aria-label="Loading workspace"><div class="card card-pad section-gap"><h2>Connecting to your workspace…</h2><p class="muted">Your secure company records are loading.</p><div class="skeleton-row"><span></span><span></span><span></span></div></div><div class="metrics skeleton-metrics" aria-hidden="true"><div class="card skeleton-tile"></div><div class="card skeleton-tile"></div><div class="card skeleton-tile"></div><div class="card skeleton-tile"></div></div><div class="card skeleton-list" aria-hidden="true"><div class="skeleton-row"><span></span><span></span><span></span></div><div class="skeleton-row"><span></span><span></span><span></span></div><div class="skeleton-row"><span></span><span></span><span></span></div></div></section></main>
+  <footer><span>TechbyHIT Private Limited</span><span>Private workspace · TechbyHIT One</span></footer>
+</div>
+</div>
+<div class="overlay" id="overlay"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-btn" id="close" aria-label="Close dialog"><span data-icon="x"></span></button></div><div id="modal-content"></div></section></div>
+<div id="toast" role="status" class="toast"></div>
+<script src="/qr-code.js"></script>
+<script src="/app.js?v=ems-v2-20261222"></script>
+<script src="/ems-enterprise.js?v=ems-v2-20261222"></script>
+<script src="/ems-rbac.js?v=ems-v2-20261222"></script>
+<script src="/ems-corporate-os.js?v=ems-v2-20261222"></script>
+</body></html>

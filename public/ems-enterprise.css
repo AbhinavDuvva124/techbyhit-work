@@ -1,0 +1,163 @@
+/* TechbyHIT One EMS — Enterprise Modules Design System Extension
+   Retains neutral white surfaces, crisp borders, blue/cyan identity, and restrained amber accents. */
+
+.ent-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--line);
+  padding: 0 18px 12px;
+  margin-bottom: 16px;
+}
+.ent-tab {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 13px;
+  cursor: pointer;
+}
+.ent-tab:hover { background: #f2f7ff; color: var(--blue); }
+.ent-tab.active { background: #e8f3ff; color: var(--blue); border-color: #cde3ff; font-weight: 700; }
+
+.ent-kanban-wide {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(220px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+.ent-kanban-bugs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.ent-severity-critical { background: #ffe4e6; color: #9f1239; }
+.ent-severity-high { background: #ffedd5; color: #9a3412; }
+.ent-severity-medium { background: #e0f2fe; color: #075985; }
+.ent-severity-low { background: #eef2f6; color: #475569; }
+
+.ent-banner-info {
+  background: #f0f7ff;
+  border: 1px solid #cce3fd;
+  color: #164e87;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+.ent-banner-warn {
+  background: #fff8eb;
+  border: 1px solid #f4d9a5;
+  color: #854d0e;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+/* Split-pane Messaging & Notepad */
+.ent-split-pane {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  min-height: 520px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  overflow: hidden;
+}
+.ent-pane-list {
+  border-right: 1px solid var(--line);
+  background: #fafcfe;
+  display: flex;
+  flex-direction: column;
+  max-height: 640px;
+  overflow-y: auto;
+}
+.ent-pane-item {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 13px 15px;
+  cursor: pointer;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.ent-pane-item:hover { background: #f0f6ff; }
+.ent-pane-item.active { background: #e8f3ff; border-left: 3px solid var(--blue); }
+.ent-pane-item strong { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ent-pane-item small { font-size: 12px; color: var(--muted); }
+.ent-pane-main { display: flex; flex-direction: column; min-width: 0; background: #fff; }
+.ent-pane-head { padding: 14px 18px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.ent-msg-stream { flex: 1; padding: 16px 18px; overflow-y: auto; max-height: 460px; display: flex; flex-direction: column; gap: 10px; }
+.ent-msg-bubble { max-width: 78%; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: #f7faff; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.ent-msg-bubble.mine { align-self: flex-end; background: #e8f3ff; border-color: #c5defe; }
+.ent-msg-bubble small { display: block; color: var(--muted); font-size: 11px; margin-bottom: 4px; }
+.ent-composer { display: flex; gap: 10px; padding: 12px 16px; border-top: 1px solid var(--line); align-items: center; }
+.ent-composer input, .ent-composer textarea { flex: 1; min-width: 0; border: 1px solid #d5e0ec; border-radius: 8px; padding: 10px 12px; font: inherit; }
+
+/* Notepad Grid */
+.ent-notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.ent-note-card { padding: 16px; display: flex; flex-direction: column; gap: 8px; min-height: 160px; }
+.ent-note-card h3 { font-size: 15px; color: var(--ink); }
+.ent-note-card p { font-size: 13px; color: var(--muted); white-space: pre-wrap; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.ent-note-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+.ent-tag-pill { font-size: 11px; font-weight: 600; background: #eef4fb; color: #2b5d94; padding: 3px 8px; border-radius: 999px; }
+
+/* Calendar Grid */
+.ent-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.ent-cal-head {
+  padding: 9px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: #f8fafd;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+.ent-cal-cell {
+  min-height: 86px;
+  padding: 7px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  font-size: 12px;
+  overflow: hidden;
+}
+.ent-cal-cell.today { background: #f0f7ff; }
+.ent-cal-cell.muted-day { background: #fafbfd; color: #9aa7b8; }
+.ent-cal-num { font-weight: 700; font-size: 12px; margin-bottom: 4px; }
+.ent-cal-pill { display: block; font-size: 11px; padding: 2px 5px; border-radius: 4px; margin-top: 3px; background: #e8f3ff; color: #075fce; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ent-cal-pill.holiday { background: #fff1dc; color: #925100; }
+.ent-cal-pill.leave { background: #e4f7ef; color: #08734e; }
+
+.ent-kv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.ent-kv-box { border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: #fbfdff; }
+.ent-kv-box small { display: block; font-size: 11px; color: var(--muted); font-weight: 600; }
+.ent-kv-box strong { display: block; font-size: 15px; margin-top: 4px; color: var(--ink); overflow-wrap: anywhere; }
+
+@media (max-width: 850px) {
+  .ent-split-pane { grid-template-columns: 1fr; }
+  .ent-pane-list { max-height: 220px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .ent-calendar-grid { font-size: 11px; }
+  .ent-cal-cell { min-height: 58px; padding: 4px; }
+}
